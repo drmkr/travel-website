@@ -1,0 +1,15 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.foreseemed.com	TRUE	/blog/foresees-esp-application-achieves-hitrust-certification	FALSE	1999999999	RecentRedirect	1:1753965005:9ocetzXXO5a5l0llg2J4qfCemLYhGbJ1SgTLHvYyLxQ=
+www.foreseemed.com	TRUE	/blog/benefits-of-machine-learning-in-healthcare	FALSE	1999999999	RecentRedirect	1:1753965179:auRDrxMaJj2Co+6fINKQYI+pceCAaqYZ9rQrcdheEDY=
+www.foreseemed.com	TRUE	/healthcare-technology-trends-2020	FALSE	1999999999	RecentRedirect	1:1753965172:rtYjzv1p1qZRyp7QfI+mT2SWBHcp++weFIqkkGKEVEQ=
+www.foreseemed.com	TRUE	/blog/cms-radv-audit	FALSE	1999999999	RecentRedirect	1:1753965718:z2tM3M6EzIsxNXO87ZqoaUbY/hhBybge8+x1WsuV7M4=
+.hsforms.net	TRUE	/	FALSE	1999999999	__cf_bm	gXvI0ce9iRIVI1qxAEyxgIWxY1f4QLHB2.Kb9Kdd0zM-1753965006-1.0.1.1-PhXchhfvHJMHgRpveU4zKdoZQQHs5HkFgGwg4HaZmeksJ3nqTmR4brE0BBzQqwm7I.q1IAMX48GnEmJY._vbjJhD1.xtOtnn.I6d2uR4bZc
+.hs-scripts.com	TRUE	/	FALSE	1999999999	__cf_bm	l7jTpfJAGDsv5a83tfMlKxKpSiMFmfrsYvSB_C_GSWU-1753965010-1.0.1.1-Lnh3G75DxOswGeHQUnuWTH6wd.uM0OekPlaxvMW7MNER1cis0HeSuajKCnd8ky3r3k1s1l5nMRUCG5VH59yQKIvvt0Xs_JxyUO7gBIB60OA
+.hubspot.com	TRUE	/	FALSE	1999999999	__cf_bm	5_9FL8mfCqgI1pdDE0wPwvYFhrpaeTU0s5Zm_7x5ogw-1753965120-1.0.1.1-5C6.4_CvLUq0VwxmHwyHLBhBN042UIaUEzwPDGHfYbZ66OS7C8eVFdd3cM7HsbzIzT8tAWNrGcAeyYBj0c2W6RoLfyW1YlIvcM6mEi2.BhU
+.hubspot.com	TRUE	/	FALSE	1999999999	_cfuvid	GZ.EROOb8.dfilCXKlHW5CGQDoS55a5kph9Ae4Y_RSo-1753965120129-0.0.1.1-604800000
+no-cache.hubspot.com	TRUE	/	FALSE	1999999999	SameSite	None
+.hscta.net	TRUE	/	FALSE	1999999999	__cf_bm	_V8_3q_3x1hMKHV9Ac4UPPXdoT02O5RdTzmtSQgFoBo-1753965121-1.0.1.1-Kw6DCZ95bC9ZWfwsyhTPwS6sO7lUCCi3.O2DAEk8U2id5px2cViGaqlEXXUNnAq3ujfTlRf57S_mFk9YsAIooBXfisfrgYmJeUQuxAY4Eqo
+js.hscta.net	TRUE	/	FALSE	1999999999	SameSite	None
+www.foreseemed.com	TRUE	/	FALSE	1999999999	crumb	BZOTkY/VLNGVOTNlZGNiNjcyZmM1NmNiZWY4NjE0YzNmN2JkZTIx
+

@@ -1,0 +1,18 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 31 Jul 2025 17:58:51 at https://www.foreseemed.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.foreseemed.com/ -O1 "C:\My Web Sites\drmkrproject" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:00:21	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://www.foreseemed.com/)
+18:04:38	Error: 	"Not Found" (404) at link https://www.foreseemed.com/"https://www.youtube.com/embed/zlzyguophpI/" (from https://www.foreseemed.com/)
+18:04:38	Error: 	"Not Found" (404) at link https://www.foreseemed.com/"https://www.youtube.com/embed/zlzyguophpI?wmode=opaque%22 (from https://www.foreseemed.com/)
+18:06:27	Error: 	"Not Found" (404) at link https://www.foreseemed.com/"https://www.youtube.com/embed/u5h6jw7NJBw/" (from https://www.foreseemed.com/hcc-risk-adjustment-coding)
+18:06:27	Error: 	"Not Found" (404) at link https://www.foreseemed.com/"https://www.youtube.com/embed/u5h6jw7NJBw?wmode=opaque%22 (from https://www.foreseemed.com/hcc-risk-adjustment-coding)
+18:06:48	Error: 	"Not Found" (404) at link https://www.foreseemed.com/"https://www.youtube.com/embed/0rgaa28cBE4/" (from https://www.foreseemed.com/hcc-risk-adjustment-coding)
+18:06:48	Error: 	"Not Found" (404) at link https://www.foreseemed.com/"https://www.youtube.com/embed/0rgaa28cBE4?wmode=opaque%22 (from https://www.foreseemed.com/hcc-risk-adjustment-coding)
+
+HTTrack Website Copier/3.49-2 mirror complete in 16 minutes 27 seconds : 690 links scanned, 682 files written (84921562 bytes overall) [50169166 bytes received at 50829 bytes/sec], 47400428 bytes transferred using HTTP compression in 252 files, ratio 24%, 2.3 requests per connection
+(7 errors, 0 warnings, 0 messages)
